@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GIFT CUSTOMIZATION</title>
+    <link rel="stylesheet" href="css/gift.css">
+    <link
+      href="https://fonts.googleapis.com/css2?family=ADLaM+Display&family=Albert+Sans:ital,wght@0,100..900;1,100..900&family=Ancizar+Sans:ital,wght@0,100..1000;1,100..1000&family=Ancizar+Serif:ital,wght@0,300..900;1,300..900&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Dokdo&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poetsen+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Satisfy&family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header class="header">
+        <div class="nav-logo">
+          <div class="blink-overlay"> <img src="images/logo.png" alt=""></div>
+          <h1><em>VibeyGiftey</em></h1>
+    
+        </div>
+        <div class="navbar">
+          <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="category.html">Categories</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="blog.html">Blogs</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="about.html">About Us</a></li>
+          </ul>
+          <div class="search-box">
+    
+            <input type="text" id="searchInput" placeholder="Search">
+            <span class="icon"><i class="fa-solid fa-magnifying-glass"></i></span>
+          </div>
+        </div>
+    
+        <div class="top-menu">
+          <div class="dropdown">
+            <button onclick="myFunction()" class="dropbtn">
+              <img src="images/homelogo.png" alt="" width="60">
+            </button>
+    
+            <div id="myDropdown" class="dropdown-content">
+              <h3>My Accounts</h3>
+              <hr>
+              <a href="personal.html">Account Information</a>
+              <a href="order.html">My Order</a>
+              <a href="tracking.html">Tracking Order</a>
+              <a href="password.html">Password Manager</a>
+              <a href="logout.html">Logout</a>
+            </div>
+          </div>
+    
+          <div class="top-heart">
+            <a href="heart.html"><i class="fa-regular fa-heart"></i></a>
+          </div>
+          <div class="top-cart">
+            <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></i></a>
+          </div>
+          <div class="top-bell">
+    
+            <button id="openPopupBtns"> <i class="fa-regular fa-bell"></i></button>
+    
+            <div id="popupOverlayinfo" class="popup-overlayinfo">
+              <div class="popup-contentinfo">
+                <h3>Order/Delivery Notifications</h3>
+                <br>
+                <p>We offer fast and reliable delivery to ensure your gihts arrive fresh, on time, and beautifully 
+                  packaged.Choose from standard, express, or same-day delivery options at checkout.</p>
+                <span class="close-btns" id="closePopupBtns">&times;</span>
+    
+              </div>
+            </div>
+          </div>
+    
+        </div>
+    
+    
+      </header>
+      <br>
+      <section class="page2-bg">
+        <div class="checkout-container">
+            <h2>Billing Detials</h2>
+            <form id="checkoutForm">
+                <div class="page3-item">
+                    <div class="page3-info">
+                        <label>First Name*</label>
+                        <input type="text" id="firstname" placeholder="Ex.jhon">
+    
+                    </div>
+                    <div class="page3-info">
+                        <label>Last Name*</label>
+                        <input type="text" id="lastname" placeholder="Ex.Doe">
+                    </div>
+                </div>
+    
+    
+                <label>Country*</label>
+                <input type="text" id="country" placeholder="Select Country">
+    
+                <label>Street Address*</label>
+                <input type="text" id="address" placeholder="Enter Street Address">
+    
+                <label>City*</label>
+                <input type="text" id="city" placeholder="Select City">
+    
+                <label>State*</label>
+                <input type="text" id="state" placeholder="Select State">
+    
+                <label>Zip Code*</label>
+                <input type="text" id="zipcode" placeholder="select Zip Code">
+    
+                <label>E-Mail*</label>
+                <input type="email" id="email" placeholder="Enter E-mail Id">
+    
+                <label>Phone*</label>
+                <input type="tel" id="phone" placeholder="Enter Phone Number">
+    
+            </form>
+            <div class="delivery-address">
+                <div class="delivery-item">
+                    <p>Use a different Billing address</p>
+                </div>
+                <div class="delivery-item">
+                    <p>Same as shipping address</p>
+                </div>
+            </div>
+        </div>
+        <div class="page2-containerpay" style="margin-right: 40px; margin-top: 50px;">
+            <div class="order-item" style="border-radius: 10px;">
+                <h2>Order Summary</h2>
+                <br>
+                <hr>
+                <br>
+                <div class="summary-item">
+                  <p>Items</p>
+                  <p>1</p>
+                </div>
+                <div class="summary-item">
+                  <p>Subtotal</p>
+                  <p>Rs.1000</p>
+                </div>
+                <div class="summary-item">
+                  <p>Shipping</p>
+                  <p>Rs.00.0</p>
+                </div>
+                <div class="summary-item">
+                  <p>Taxes</p>
+                  <p>Rs.00.0</p>
+                </div>
+                <div class="summary-item">
+                  <p>Coupen Discount</p>
+                  <p>Rs.150</p>
+                </div>
+                <br>
+                <hr>
+                <br>
+                <div class="summary-item">
+                  <p>Total</p>
+                  <p>Rs.850</p>
+                </div>
+                <br>
+                <a href="order.html" class="proceed">Proceed to pay</a>
+              </div>
+              <br>
+              <img src="images/image 57.png" alt="" style="width: 450px; height: 500px;">
+        </div>
+    </section>
+    <br>
+    <footer class="footer">
+        <div class="footer-container">
+          <div class="footer-item">
+            <div class="nav-logo">
+              <div class="blink-overlay"> <img src="images/logo.png" alt=""></div>
+              <h1><em>VibeyGiftey</em></h1>
+    
+            </div>
+          </div>
+          <div class="footer-item">
+            <ul>
+              <li>Customer Service</li>
+              <li>My Account</li>
+              <li>Checkup</li>
+              <li>FAQ</li>
+              <li>Return</li>
+    
+            </ul>
+          </div>
+          <div class="footer-item">
+            <ul>
+              <li>Company</li>
+              <li>About Us</li>
+              <li>Blogs</li>
+              <li>Contact Us</li>
+              <li>Career</li>
+            </ul>
+          </div>
+          <div class="footer-item">
+            <ul>
+              <li>Our information</li>
+              <li>Privacy</li>
+              <li>Terms & Conditions</li>
+              <li>Customer Feed back</li>
+    
+            </ul>
+          </div>
+          <div class="footer-item">
+            <ul>
+              <li>Mobile:123-456-789</li>
+              <li>Email_Vibeygif@gmail.com</li>
+              <li>Address:12,north city-001</li>
+            </ul>
+            <div class="foot-icon">
+              <div class="icon-item">
+                <i class="fa-brands fa-whatsapp"></i>
+              </div>
+              <div class="icon-item">
+                <i class="fa-brands fa-facebook"></i>
+              </div>
+              <div class="icon-item">
+                <i class="fa-brands fa-instagram"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+    
+        <p>© 2025 Giftey.co. All rights reserved.</p>
+        <h4>Terms & Conditions | Privacy Policy</h4>
+      </footer>
+    
+      <script src="script/gift.js"></script>
+</body>
+</html>
